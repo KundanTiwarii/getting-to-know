@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Business Card</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="business-card">
+<img class="profile-image" src="https://drive.google.com/thumbnail?id=1Mp7x5ovK86fdo_2Q3FisK-iAa_5d6uRe&sz=w1000" alt="Profile Image" height="220" width="180">
+<p class="full-name"><strong>KUNDAN KUMAR TIWARI</strong></P>
+<p class="designation">Founder&CEO</p>
+<p class="company">@tiwaritech</p>
+<hr>
+<p class="email">Email: kundantiwari2311@gmail.com</p>
+<p class="phone-number">Phone: (123) 456-7890</p>
+<a href="#">Portfolio</a>
+</hr>
+<hr>
+<div class="social-media">
+<h2>Connect with me</h2>
+<a href="https://x.com/KundanTiwari24">Twitter/X</a>
+<a href="https://www.linkedin.com/in/kundan-kumar-tiwari-6752b836b/">LinkedIn</a>
+<a href="https://github.com/KundanTiwarii">GitHub</a>
+</div>
+</div>
+</body>
+</html>
